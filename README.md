@@ -1,1 +1,1 @@
-# code-reviewer-test
+"This is a test for my script."
